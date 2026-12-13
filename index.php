@@ -40,6 +40,26 @@ if( isset($_POST['submit']) && isset($_POST['name']) && isset($_POST['email']) &
 
 	// Save the visitor's booking details into the database.
 	if( $dbo->query("INSERT INTO Reservation (Number, Name, Email, Phone, BookingDate, BookingTime, Adults, Children) VALUES ('$booking_no', '$name', '$email', '$phone', '$bookingdate', '$bookingtime', '$adults', '$children')") ) {
+
+		// Include the library for sending emails
+		require_once('./inc/mail.php');
+
+		// Send an email with the booking details or show an error message if sending has failed
+		try {
+			// Load our mail class
+			require_once('./inc/mail.php');
+
+			// Set the parameters of our email
+			$mail->Subject = 'Table Reservation Confirmation';
+			$mail->Body = "Dear $name,<br><br>\n\nYour table reservation has been successfully made.<br><br>\n\n<b>Booking Number: $booking_no<br>\nBooking Date: $bookingdate<br>\nBooking Time: $bookingtime<br>\n</b>Number of Adults: $adults<br>\nNumber of Children: $children<br><br>\n\nThank you for choosing our restaurant!<br><br>\n\nBest regards,<br>\ndatikothechef.com";
+			$mail->addAddress( $email );
+
+			// Send our mail
+			$mail->send();
+		} catch (Exception $e) {
+			echo '<script type="text/javascript">Message could not be sent. Mailer Error: '.$mail->ErrorInfo.'</script>';
+		}
+
 		echo '<script type="text/javascript">alert("Your order has been taken, confirmation sent to \n'.$email.'.\nPlease save your booking number "+"'.$booking_no.'");</script>';
 		echo '<script type="text/javascript">document.location = "/";</script>';
 	} else {
