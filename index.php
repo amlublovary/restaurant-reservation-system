@@ -49,12 +49,11 @@ if( isset($_POST['submit']) && isset($_POST['name']) && isset($_POST['email']) &
 			// Load our mail class
 			require_once('./inc/mail.php');
 
-			// Set the parameters of our email
+			// Set the parameters of our email and send it
 			$mail->Subject = 'Table Reservation Confirmation';
-			$mail->Body = "Dear $name,<br><br>\n\nYour table reservation has been successfully made.<br><br>\n\n<b>Booking Number: $booking_no<br>\nBooking Date: $bookingdate<br>\nBooking Time: $bookingtime<br>\n</b>Number of Adults: $adults<br>\nNumber of Children: $children<br><br>\n\nThank you for choosing our restaurant!<br><br>\n\nBest regards,<br>\ndatikothechef.com";
+			$mail->Body = "Dear $name,<br><br>\n\nYour table reservation has been successfully made.<br><br>\n\n<b>Booking Number: $booking_no<br>\nBooking Date: $bookingdate<br>\nBooking Time: $bookingtime<br>\n</b>Phone: $phone<br>\nNumber of Adults: $adults<br>\nNumber of Children: $children<br><br>\n\nThank you for choosing our restaurant!<br><br>\n\nBest regards,<br>\ndatikothechef.com";
 			$mail->addAddress( $email );
-
-			// Send our mail
+			$mail->addBCC( MAIL_RECEIVER );
 			$mail->send();
 		} catch (Exception $e) {
 			echo '<script type="text/javascript">Message could not be sent. Mailer Error: '.$mail->ErrorInfo.'</script>';

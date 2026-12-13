@@ -30,6 +30,7 @@ date_default_timezone_set('Asia/Tbilisi');          // Set our time zone which m
 define('MAIL_ERROR', false);                         // Show errors when sending an email?
 define('MAIL_SERVER', 'mail.pullmantbilisi.com');   // Address of our mail server
 define('MAIL_SENDER', 'noreply@datikothechef.com'); // Our sender's email address
+define('MAIL_RECEIVER', 'noreply@datikothechef.com'); // The restaurant management's email address
 define('MAIL_USERNAME', 'noreply@pullmantbilisi.com');  // Username of our email account
 define('MAIL_PASSWORD', 'Pullm@n22');               // Password of our email account
 define('MAIL_TLS', true);                           // Enable TLS-type encryption?
