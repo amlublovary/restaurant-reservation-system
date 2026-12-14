@@ -14,5 +14,7 @@
 > 
 > Password: datikoadmin
 
+Guided demo on my YouTube channel https://www.youtube.com/watch?v=s7PcpmfKkyY&list=PLF5IvQmfWbp0
+
 This application aims to enhance customer service by offering a comprehensive view of available tables in the restaurant before arriving to the venue, allowing guests to choose their preferred seating in advance, explore the restaurant's menu, and add their reservation to their calendar.
 Additionally, it alleviates the manager from the need to handle each reservations individually, saving them time on note-taking, providing an overview of upcoming bookings, and allowing to reserve tables and prepare the kitchen staff in advance. Developed using common web standards such as HTML, CSS, JavaScript, PHP and SQL.
