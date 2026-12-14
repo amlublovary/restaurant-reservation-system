@@ -1,5 +1,5 @@
 # restaurant-table-reservation
-`Note: This is my IB project with work in progress.`
+`Note: This is my IB Computer Science project with work in progress.`
 
 ![Cover](https://github.com/amlublovary/restaurant-table-reservation/raw/main/images/cover.jpg)
 
