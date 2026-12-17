@@ -22,17 +22,17 @@ define('LOG_ERROR', false);					        // If set to true then log errors to a f
 
 define('DB_SERVER', 'db');					        // Name of our database server (usually localhost)
 define('DB_USERNAME', 'datikothechef');		        // Username for our database
-define('DB_PASSWORD', 'AuJ7k68cXCTnpPSX');	        // Password for our database
+define('DB_PASSWORD', '***************');	        // Password for our database
 define('DB_NAME', 'datikothechef');			        // Name of our database
 
 date_default_timezone_set('Asia/Tbilisi');          // Set our time zone which might be different from the server's time zone
 
 define('MAIL_ERROR', false);                         // Show errors when sending an email?
-define('MAIL_SERVER', 'mail.pullmantbilisi.com');   // Address of our mail server
+define('MAIL_SERVER', 'mail.datikothechef.com');   // Address of our mail server
 define('MAIL_SENDER', 'noreply@datikothechef.com'); // Our sender's email address
 define('MAIL_RECEIVER', 'noreply@datikothechef.com'); // The restaurant management's email address
-define('MAIL_USERNAME', 'noreply@pullmantbilisi.com');  // Username of our email account
-define('MAIL_PASSWORD', 'Pullm@n22');               // Password of our email account
+define('MAIL_USERNAME', 'noreply@datikothechef.com');  // Username of our email account
+define('MAIL_PASSWORD', 'Datiko123!!!');               // Password of our email account
 define('MAIL_TLS', true);                           // Enable TLS-type encryption?
 define('MAIL_PORT', '587');                         // TCP port for outgoing mails
 
